@@ -1,8 +1,8 @@
 class Bsk < Formula
   desc "Connect AI agents to a real, logged-in Chromium browser"
   homepage "https://github.com/Tencent/BrowserSkill"
-  url "https://github.com/Tencent/BrowserSkill/archive/refs/tags/cli-v0.5.0.tar.gz"
-  sha256 "641451a4221f1d8563517c642bbd94506761e690ac0970d1554a8a490581ec0a"
+  url "https://github.com/Tencent/BrowserSkill/archive/refs/tags/cli-v0.6.0.tar.gz"
+  sha256 "e097a4e272970d70336e6910ff5ed49656562afc459dad0622567d57696ea3f4"
   license "MIT"
 
   livecheck do
@@ -14,13 +14,13 @@ class Bsk < Formula
 
   resource "binary" do
     on_arm do
-      url "https://github.com/Tencent/BrowserSkill/releases/download/cli-v0.5.0/bsk-v0.5.0-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "7db0665a2bdc0c9287f8806ab572a257ffcfb849e27291b1140bd46e21a6a34a"
+      url "https://github.com/Tencent/BrowserSkill/releases/download/cli-v0.6.0/bsk-v0.6.0-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "4466b7f663fcb68309422d3f3b401e6e615108a2893558eb3b1deefb0435029d"
     end
 
     on_intel do
-      url "https://github.com/Tencent/BrowserSkill/releases/download/cli-v0.5.0/bsk-v0.5.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "4e4f14183511f8d03487cad93549c9db8ea10360ac01a9aa35876b184bc3ea07"
+      url "https://github.com/Tencent/BrowserSkill/releases/download/cli-v0.6.0/bsk-v0.6.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "59a4ead3ef8ec6e9239a71dd2afc5dd8c8f6a455e08881d78f28778be3ecedb7"
     end
   end
 
