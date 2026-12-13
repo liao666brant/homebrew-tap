@@ -1,8 +1,8 @@
 class CcSwitch < Formula
   desc "All-in-one desktop assistant for AI coding tools"
   homepage "https://github.com/farion1231/cc-switch"
-  url "https://github.com/farion1231/cc-switch/archive/refs/tags/v4.0.52.tar.gz"
-  sha256 "d66a1282f094725162206d5eb776c1b9ec27c4d5a60bca23e105e431fe326c7f"
+  url "https://github.com/farion1231/cc-switch/archive/refs/tags/v4.0.53.tar.gz"
+  sha256 "b53196773e3a6ef7807f6bfba28d234e6f20659b51f5216db1fef919445a1b5b"
   license "MIT"
 
   livecheck do
@@ -14,13 +14,13 @@ class CcSwitch < Formula
 
   resource "binary" do
     on_arm do
-      url "https://github.com/farion1231/cc-switch/releases/download/v4.0.52/CC-Switch-v4.0.52-Linux-arm64.deb", using: :nounzip
-      sha256 "19028345f0e928613423c30c25452db3470d0ead270672cf188980172d0622c5"
+      url "https://github.com/farion1231/cc-switch/releases/download/v4.0.53/CC-Switch-v4.0.53-Linux-arm64.deb", using: :nounzip
+      sha256 "f5a9d9253e77424c674b7c97fcbbee25e49393abfda2d954fd1186048339c128"
     end
 
     on_intel do
-      url "https://github.com/farion1231/cc-switch/releases/download/v4.0.52/CC-Switch-v4.0.52-Linux-x86_64.deb", using: :nounzip
-      sha256 "6b2e67c09b224a2a43b2f8ea35acea2d38a41ca99e452006c7334a9606f3f133"
+      url "https://github.com/farion1231/cc-switch/releases/download/v4.0.53/CC-Switch-v4.0.53-Linux-x86_64.deb", using: :nounzip
+      sha256 "44c00d2de6f792dc236a6787ee6f860f797f2c2b39fcc14b9520dff939b6ce02"
     end
   end
 
